@@ -16,7 +16,19 @@ Here **reward 3 has the highest price**, while **reward 1 completes a set**. Gol
 1. Download [**Forma-Setup.exe**](https://github.com/korpusenk/forma-releases/releases/latest/download/Forma-Setup.exe). The installer can create a desktop shortcut and start Forma with Warframe.
 2. Run Warframe in windowed or borderless mode. The **app interface is in Russian**. Choose **RU** or **EN** in settings to match the game text.
 3. Open **Inventory → Prime Parts** in Warframe. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>, scroll when prompted and use the same shortcut to finish. Review yellow rows before saving.
-4. To scan mods, use the Orbiter's **Mods station**. Keep the pointer off the cards and scroll right, leaving one full column from the previous view.
+4. To scan mods, use the Orbiter's **Mods station**. Keep the pointer off the cards and scroll right, leaving one full column from the previous view. Separate stacks of the same mod and rank on one screen count together. Repeated frames do not increase the total.
+
+<details>
+<summary><strong>Optional automatic scrolling</strong></summary>
+
+Manual scrolling is the default. The [Warframe EULA](https://www.warframe.com/en/EULA) restricts automated control. Using automatic scrolling may put your account at risk.
+
+1. In Forma, open **Сканировать**, check **Автопрокрутка при сканировании**, then select **Начать с прокруткой**. Forma remembers your choice on this PC.
+2. For Prime parts, relics and arcanes, leave the pointer between columns. At the Mods station, leave it between rows or just above the bottom scroll bar. Release the keyboard and mouse buttons.
+3. Forma returns to the start, then advances one step after reading each stable view. Switching windows, skipping a page or a stalled list stops automatic scrolling. If Warframe ignores the wheel, you can continue manually.
+4. When **Готово** appears, review the result. Press **Ctrl + Alt + S** to start or stop subsequent scans. To return to manual mode, uncheck the option and select **Начать**.
+
+</details>
 
 > **Requirements** include Windows x64, [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) and Windows OCR for the selected game language. The installer has no Windows Authenticode signature. Downloads work without a GitHub account.
 
