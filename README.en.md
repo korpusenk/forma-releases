@@ -1,5 +1,4 @@
-<p align="center"><img src="media/forma.png" width="72" alt=""></p>
-<h1 align="center">Forma for Warframe</h1>
+# <img src="media/cover.en.svg" width="100%" alt="Forma for Warframe">
 <p align="center">Compare relic rewards, value your inventory and spot the last part of a set.</p>
 <p align="center">
   <strong><a href="https://github.com/korpusenk/forma-releases/releases/latest/download/Forma-Setup.exe">Download for Windows x64</a></strong> ·

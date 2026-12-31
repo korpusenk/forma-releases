@@ -1,5 +1,4 @@
-<p align="center"><img src="media/forma.png" width="72" alt=""></p>
-<h1 align="center">Forma для Warframe</h1>
+# <img src="media/cover.svg" width="100%" alt="Forma для Warframe">
 <p align="center">Что взять из реликвии, сколько стоит инвентарь и чего не хватает для комплекта.</p>
 <p align="center">
   <strong><a href="https://github.com/korpusenk/forma-releases/releases/latest/download/Forma-Setup.exe">Скачать Forma для Windows x64</a></strong> ·

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="280" viewBox="0 0 1280 224" role="img" aria-labelledby="title desc">
+  <title id="title">Forma</title>
+  <desc id="desc">Инвентарь и торговля в Warframe</desc>
+  <defs>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2=".3">
+      <stop stop-color="#181818"/><stop offset=".31" stop-color="#797979"/><stop offset=".55" stop-color="#e2e2e2"/><stop offset=".73" stop-color="#868686"/><stop offset="1" stop-color="#222"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="224" fill="#000"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="54" y="106" fill="#fafafa" font-size="62" font-weight="600" letter-spacing="-1.5">Forma</text>
+    <text x="56" y="155" fill="#b5b5b5" font-size="26">Инвентарь и торговля в Warframe</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(103 21) scale(.9)"><path d="M864 67 1020 134 1176 67" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 72.23 1020 139.23 1176 72.23" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 77.46 1020 144.46 1176 77.46" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 82.69 1020 149.69 1176 82.69" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 87.92 1020 154.92 1176 87.92" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 93.15 1020 160.15 1176 93.15" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 98.38 1020 165.38 1176 98.38" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 103.62 1020 170.62 1176 103.62" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 108.85 1020 175.85 1176 108.85" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 114.08 1020 181.08 1176 114.08" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 119.31 1020 186.31 1176 119.31" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 124.54 1020 191.54 1176 124.54" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 129.77 1020 196.77 1176 129.77" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 135 1020 202 1176 135" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M1013 67l7 -3.01 7 3.01 -7 3.01Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M1003.13 67l16.87 -7.25 16.87 7.25 -16.87 7.25Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M993.27 67l26.73 -11.5 26.73 11.5 -26.73 11.5Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M983.4 67l36.6 -15.74 36.6 15.74 -36.6 15.74Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M973.53 67l46.47 -19.98 46.47 19.98 -46.47 19.98Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M963.67 67l56.33 -24.22 56.33 24.22 -56.33 24.22Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M953.8 67l66.2 -28.47 66.2 28.47 -66.2 28.47Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M943.93 67l76.07 -32.71 76.07 32.71 -76.07 32.71Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M934.07 67l85.93 -36.95 85.93 36.95 -85.93 36.95Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M924.2 67l95.8 -41.19 95.8 41.19 -95.8 41.19Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M914.33 67l105.67 -45.44 105.67 45.44 -105.67 45.44Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M904.47 67l115.53 -49.68 115.53 49.68 -115.53 49.68Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M894.6 67l125.4 -53.92 125.4 53.92 -125.4 53.92Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M884.73 67l135.27 -58.16 135.27 58.16 -135.27 58.16Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M874.87 67l145.13 -62.41 145.13 62.41 -145.13 62.41Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M865 67l155 -66.65 155 66.65 -155 66.65Z" stroke="url(#line)" stroke-width="1.05" />
+    <path d="M864 67 1020 0 1176 67 1020 134Z M1020 134V202 M864 67v68l156 67 156-67V67" stroke="#aaa" stroke-width="1.35" /><circle cx="1020" cy="134" r="4.4" fill="#fff" /><circle cx="864" cy="67" r="2.4" fill="#ddd" /><circle cx="1176" cy="67" r="2.4" fill="#ddd" /></g>
+  </g>
+</svg>
