@@ -57,7 +57,24 @@ If the overlay misses a selection, highlight the relic, wait for the possible re
 | **Хочу** · Wishlist | Track desired items, find drop locations and set price alerts. |
 | **Комплекты** · Sets | Find missing parts and compare selling a set with selling individual parts. |
 | **Продажа** · Sales | Connect your Market account to list an item, remove an order or record a completed sale. |
-| **Тренды** · Trends | Review price movements, inventory history and recorded trades. |
+| **Тренды** · Trends | Compare prices over six hours, one day or one week and spot rising or falling items. |
+| **История** · History | View inventory value and recorded sales. Use the mouse or arrow keys to explore the chart. |
+
+### Find a fissure for a wishlist item
+
+Add an item or set to **Хочу** and select **Разрывы**. Forma checks missing parts and shows owned relics, the drop chance per opening and time remaining on matching missions. Node access depends on your progress in the game.
+
+![Matching relics and active fissures for a sample Loki Prime set](media/fissures.png)
+
+In this example an Intact Axi S2 has a higher chance of dropping the Loki Prime Blueprint than a Radiant one. The timers are examples. The app refreshes the mission list every minute while this panel is open.
+
+### Plan a Ducat exchange
+
+Open **Инвентарь → К Баро** and enter the number of Ducats you still need. Forma uses recent seller prices to find the lowest estimated platinum cost. Remove any line with the × button to recalculate.
+
+![Eight example parts worth 500 Ducats, with one copy of each item kept in reserve](media/ducats.png)
+
+Here, eight parts yield 500 Ducats at an estimated cost of 35 platinum. Complete sets and parts needed for wishlist sets are protected. Double-check your listings if Market is disconnected. The checkboxes are a checklist. You make the exchange in the game.
 
 <details>
 <summary><strong>Rescanning and backups</strong></summary>
